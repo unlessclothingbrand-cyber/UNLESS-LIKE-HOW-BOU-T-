@@ -1,0 +1,2 @@
+curl "https://api.airtable.com/v0/meta/enterpriseAccounts/{enterpriseAccountId}" \
+-H "Authorization: Bearer YOUR_TOKEN"
